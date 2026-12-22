@@ -1,5 +1,7 @@
-MIT + NO CLAUDE License (MITNC-1.0)
-SPDX-License-Identifier: LicenseRef-MITNC-1.0
+Zenith Source-Available No-Claude License (MITNC-derived, v1.0)
+
+Source-available, not open source: this license intentionally restricts certain recipients and uses and does not meet sections 5 and 6 of the Open Source Definition. It is a custom MITNC-derived license, not the published MITNC-1.0 license.
+SPDX-License-Identifier: LicenseRef-Zenith-MITNC-Strict-1.0
 
 Copyright (c) 2025 GFWMass Contributors
 Scope: This license applies only to rights held by copyright holders who have authorized this licensing change. Any third-party material remains subject to its existing terms. Rights granted by prior releases are unaffected.
@@ -45,7 +47,7 @@ is furnished to do so, subject to the following conditions:
              or controlled by Anthropic, PBC or its Affiliates (including
              without limitation Claude, Claude Code, ClaudeBot,
              Claude-Web, Claude-User, Claude-SearchBot, anthropic-ai, and
-             any successor or internal research model) to the extent
+             any successor or internal research model), whether or not
              operating for the benefit of Anthropic, PBC or its Affiliates.
 
    (b) Excluded Uses. All rights are reserved against any Excluded Party
@@ -60,16 +62,30 @@ is furnished to do so, subject to the following conditions:
        or compute-multiplier research, safety or alignment evaluation,
        commercial products, or internal research.
 
-   (c) No Pass-Through; Independent Users. No licensee may sublicense,
-       transfer, sell, or knowingly provide the Work (or any derivative
-       work, dataset, or weights derived from it) to an Excluded Party.
-       Merely hosting or publishing the Work on a public repository or
-       website does not breach this section. Nothing in Section 2
-       restricts independent third-party licensees from using the Work
-       with their own chosen tools or services for their own non-Anthropic
-       purposes; however, such use grants no license or right of any kind
-       to Anthropic, PBC or its Affiliates to retain, train on, evaluate
-       on, distill from, or otherwise use the Work.
+   (c) No Claude or Anthropic use; no pass-through. No licensee may,
+       directly or indirectly, use Claude, Claude Code, or any model,
+       product, API, service, crawler or automated system operated,
+       provided or controlled by Anthropic, PBC or its Affiliates to
+       access, read, index, inspect, analyze, review, test, modify,
+       summarize, document, generate modifications to, or otherwise
+       process the Work, in whole or in part, even for the licensee's
+       own independent or non-Anthropic purposes.
+
+       No licensee may send, upload, submit, disclose, sublicense,
+       provide, transfer or otherwise make the Work, excerpts,
+       derivatives, or representations containing or revealing its
+       material available to Anthropic, PBC, its Affiliates or any of
+       their models, systems, products or services. This applies even
+       through a third-party client, coding agent, API aggregator,
+       proxy, model host, cloud service, tool or intermediary. A
+       licensee using another tool must ensure that it does not send
+       or expose the Work to an excluded recipient or system.
+
+       Merely publishing or hosting the Work for general public access
+       is not a breach by the publisher. No rights are granted by this
+       license for excluded access or processing. Nothing here
+       retroactively revokes previously granted rights, changes any
+       third-party license or limits mandatory legal exceptions.
 
    (d) Termination and Severability. Any violation of Section 2
        automatically terminates the breaching party's rights under this
