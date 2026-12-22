@@ -47,4 +47,4 @@ https://forum.blackfox.qzz.io/posts/introduction-to-gfwmass/
 
 The original, detailed README has been saved as [README.backup.md](README.backup.md).
 
-License: MIT (see the LICENSE file).
+New license grants for owner-controlled material are under **MITNC Strict (Zenith Source-Available No-Claude License, v1.0)**. See [LICENSE](LICENSE). This is source-available, not open source. Previously granted rights and third-party license terms remain unaffected.
